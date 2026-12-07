@@ -218,7 +218,7 @@ The research explored machine-learning approaches for predicting student academi
 ### University of Southern California
 
 **M.S. Applied Data Science**  
-GPA: **3.85 / 4.0** • Expected December 2026
+GPA: **3.92 / 4.0** • Expected December 2026
 
 ### Visvesvaraya Technological University
 
